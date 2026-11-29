@@ -2,7 +2,7 @@ Welcome to the FNF-WebPort modding wiki!
 
 [Songs](https://github.com/Joshygamer1/FNF-WebPort/wiki/Songs)
 
-Characters
+[Characters](https://github.com/Joshygamer1/FNF-WebPort/wiki/Characters)
 
 Stages
 
