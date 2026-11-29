@@ -1,6 +1,6 @@
 Welcome to the FNF-WebPort modding wiki!
 
-Songs
+[Songs](https://github.com/Joshygamer1/FNF-WebPort/wiki/Songs)
 
 Characters
 
