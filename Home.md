@@ -6,6 +6,6 @@ Welcome to the FNF-WebPort modding wiki!
 
 [Stages](https://github.com/Joshygamer1/FNF-WebPort/wiki/Stages)
 
-Weeks
+[Weeks](https://github.com/Joshygamer1/FNF-WebPort/wiki/Weeks)
 
 Bugs
