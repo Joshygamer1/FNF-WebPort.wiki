@@ -8,4 +8,4 @@ Welcome to the FNF-WebPort modding wiki!
 
 [Weeks](https://github.com/Joshygamer1/FNF-WebPort/wiki/Weeks)
 
-Bugs
+[Bugs](https://github.com/Joshygamer1/FNF-WebPort/wiki/Bugs)
