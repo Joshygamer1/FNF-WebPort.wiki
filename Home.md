@@ -4,7 +4,7 @@ Welcome to the FNF-WebPort modding wiki!
 
 [Characters](https://github.com/Joshygamer1/FNF-WebPort/wiki/Characters)
 
-Stages
+[Stages](https://github.com/Joshygamer1/FNF-WebPort/wiki/Stages)
 
 Weeks
 
